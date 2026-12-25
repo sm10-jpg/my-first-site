@@ -457,3 +457,13 @@ a {
     font-size: 2rem;
   }
 }
+.faq { max-width: 720px; margin: auto; }
+.faq details { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+.faq summary { font-weight: 700; cursor: pointer; }
+.cta { background: var(--accent); color: var(--navy); text-align: center; padding: 2.5rem 0; }
+.cta .btn { background: var(--navy); color: #fff; margin-top: 1rem; }
+.sticky-call { display: none; }
+@media (max-width: 900px) {
+  body { padding-bottom: 4rem; }
+  .sticky-call { display: block; position: fixed; bottom: 0; left: 0; right: 0; z-index: 200; padding: 1rem; text-align: center; font-weight: 800; background: var(--accent); color: var(--navy); }
+}
